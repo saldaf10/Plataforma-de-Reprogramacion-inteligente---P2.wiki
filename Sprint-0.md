@@ -65,4 +65,8 @@ Desarrollar una **Plataforma de Reprogramación Inteligente (PRI)** como aplicac
 - **Canales de comunicación** (SMS, WhatsApp, email).
 - **API de mapas (Google Maps)** para validación de direcciones.
 
-**Acción recomendada:**
+**Diagrama de usabilidad:**
+
+<img width="1879" height="667" alt="image" src="https://github.com/user-attachments/assets/df80bd4c-df53-489f-8753-bf96490b5667" />
+
+
