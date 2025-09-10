@@ -19,17 +19,13 @@ El sistema busca reducir los reprocesos (12% de entregas fallidas en promedio) m
 ### Fundadores / Equipo de Gestión
 El equipo de desarrollo está conformado por profesionales en formación en ingeniería de sistemas, con experiencia en **arquitectura de software, desarrollo backend/frontend, pruebas de calidad y metodologías ágiles**.
 
-<html>
-<body>
-<!--StartFragment-->
-Juan Villa | jjvillas@eafit.edu.co | Scrum Master - QA Tester
--- | -- | --
-Camilo Soto | cesotor@eafit.edu.co | Product Owner
-Jacobo Restrepo | jrestrep32@eafit.edu.co | Backend Developer
-Pedro Saldarriaga | psaldarrif@eafit.edu.co | Frontend Developer
-<!--EndFragment-->
-</body>
-</html>
+| Integrante        | Correo Institucional      | Rol              |
+|-------------------|---------------------------|------------------|
+| Juan Villa        | jjvillas@eafit.edu.co     | Scrum Master -QA Tester|
+| Camilo Soto       | cesotor@eafit.edu.co      | Product Owner    |
+| Jacobo Restrepo   | jrestrep32@eafit.edu.co   | Backend Developer|
+| Pedro Saldarriaga | psaldarrif@eafit.edu.co   | Frontend Developer |
+
   
 La complementariedad de habilidades técnicas y de gestión garantiza capacidad para abordar tanto los aspectos de implementación como la validación del modelo de negocio.
 
