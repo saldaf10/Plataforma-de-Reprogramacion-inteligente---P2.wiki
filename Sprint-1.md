@@ -19,10 +19,17 @@ El sistema busca reducir los reprocesos (12% de entregas fallidas en promedio) m
 ### Fundadores / Equipo de Gestión
 El equipo de desarrollo está conformado por profesionales en formación en ingeniería de sistemas, con experiencia en **arquitectura de software, desarrollo backend/frontend, pruebas de calidad y metodologías ágiles**.
 
-- Pedro Saldarriaga
-- Juan Villa
-- Jacobo Restrepo
-- Camilo Soto
+<html>
+<body>
+<!--StartFragment-->
+Juan Villa | jjvillas@eafit.edu.co | Scrum Master - QA Tester
+-- | -- | --
+Camilo Soto | cesotor@eafit.edu.co | Product Owner
+Jacobo Restrepo | jrestrep32@eafit.edu.co | Backend Developer
+Pedro Saldarriaga | psaldarrif@eafit.edu.co | Frontend Developer
+<!--EndFragment-->
+</body>
+</html>
   
 La complementariedad de habilidades técnicas y de gestión garantiza capacidad para abordar tanto los aspectos de implementación como la validación del modelo de negocio.
 
@@ -219,4 +226,8 @@ Resumen ejecutivo del plan de negocios. |
 | **Presentación Pruebas Funcionales** | Resumen de cómo se hizo el diseño de casos de prueba, cuáles casos se diseñaron por cada historia de usuario, y cuántos errores se reportaron por todos los casos de prueba ejecutados. |
 | **Presentación Calidad del Software** | 
 Demo técnica de los elementos de calidad del software. |
-|  |  |
+|  |  |Juan Villa	[jjvillas@eafit.edu.co](mailto:jjvillas@eafit.edu.co)	Scrum Master
+Camilo Soto	[cesotor@eafit.edu.co](mailto:cesotor@eafit.edu.co)	Product Owner
+Jacobo Restrepo	[jrestrep32@eafit.edu.co](mailto:jrestrep32@eafit.edu.co)	Backend Developer
+Pedro Saldarriaga	[psaldarrif@eafit.edu.co](mailto:psaldarrif@eafit.edu.co)	Frontend Developer
+Juan Villa	[jjvillas@eafit.edu.co](mailto:jjvillas@eafit.edu.co)	QA Tester
