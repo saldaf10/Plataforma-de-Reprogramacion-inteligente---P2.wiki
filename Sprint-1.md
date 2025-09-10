@@ -21,7 +21,7 @@ El equipo de desarrollo está conformado por profesionales en formación en inge
 
 | Integrante        | Correo Institucional      | Rol              |
 |-------------------|---------------------------|------------------|
-| Juan Villa        | jjvillas@eafit.edu.co     | Scrum Master -QA Tester|
+| Juan Villa        | jjvillas@eafit.edu.co     | Scrum Master - QA Tester|
 | Camilo Soto       | cesotor@eafit.edu.co      | Product Owner    |
 | Jacobo Restrepo   | jrestrep32@eafit.edu.co   | Backend Developer|
 | Pedro Saldarriaga | psaldarrif@eafit.edu.co   | Frontend Developer |
