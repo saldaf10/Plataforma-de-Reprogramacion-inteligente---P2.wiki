@@ -17,7 +17,13 @@ El proyecto consiste en desarrollar un **MVP de software** que optimice la gesti
 El sistema busca reducir los reprocesos (12% de entregas fallidas en promedio) mediante la captura de información en el primer intento fallido, habilitando la reprogramación inmediata y ofreciendo trazabilidad consolidada para todos los actores involucrados.
 
 ### Fundadores / Equipo de Gestión
-El equipo de desarrollo está conformado por profesionales en formación en ingeniería de sistemas, con experiencia en **arquitectura de software, desarrollo backend/frontend, pruebas de calidad y metodologías ágiles**.  
+El equipo de desarrollo está conformado por profesionales en formación en ingeniería de sistemas, con experiencia en **arquitectura de software, desarrollo backend/frontend, pruebas de calidad y metodologías ágiles**.
+
+- Pedro Saldarriaga
+- Juan Villa
+- Jacobo Restrepo
+- Camilo Soto
+  
 La complementariedad de habilidades técnicas y de gestión garantiza capacidad para abordar tanto los aspectos de implementación como la validación del modelo de negocio.
 
 ### Productos / Servicios
