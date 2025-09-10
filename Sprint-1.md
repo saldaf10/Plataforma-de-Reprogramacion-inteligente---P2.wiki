@@ -7,7 +7,6 @@
 <li>[ ]  Calidad del Software</li>
 <li>[ ]  Preparación de Sustentación</li>
 </ul>
-<p><a href="attachment:c715c471-7af7-41bc-be43-75c90388d886:Sprint_1_-_MVP_Versin_1_-_Documento_maestro.pdf">Sprint 1 - MVP Versión 1 - Documento maestro.pdf</a></p>
 
 # Plan de Negocio – Sprint 1
 
