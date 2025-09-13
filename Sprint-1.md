@@ -416,20 +416,6 @@ Puntos adicionales si los estándares de nombramiento son enforzados por la(s) h
 
 Puntos adicionales si la herramienta soporta corrección automática de errores estéticos, también conocidos como formateadores de código.
 
-## Extras
-
-- Seguir un *branching stategy* para Git, como: GitFlow, Github Flow, Trunk Based Development, etc. Documentar en la wiki la estrategia usada y su justificación.
-- Tener un pipeline de integración continua que automatice el proceso de calidad. Conectar dicho pipeline con el repositorio de código, y bloquear la fusión de un *pull request* hasta que el pipeline este *“green”* y tenga un *approval* (aprobado) de revisión de pares.
-- Herramientas de análisis de seguridad y
-
-| **Calidad del software** |  |
-| --- | --- |
-| 
-**Estándar de nombramiento** | ·        El proyecto sigue un estándar oficial del lenguaje /
-*framework* / comunidad?
-·        ¿Se documentó en la Wiki el estándar seguido y su justificación? |
-| **Análisis estático de código** | ·        ¿Se utiliza al menos una herramienta de análisis estático correctamente integrada al flujo de trabajo y configurada por el equipo?
-·        ¿Se documentó en la Wiki la configuración usada para la(s) herramienta(s) y su justificación? |
 
 
 ## Para el cliente
