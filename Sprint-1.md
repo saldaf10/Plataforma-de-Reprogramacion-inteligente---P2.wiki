@@ -1,11 +1,11 @@
 <html>
 <body>
 <!--StartFragment--><ul>
-<li>[ ]  Plan de Negocios</li>
-<li>[ ]  Desarrollo de Código</li>
-<li>[ ]  Diseño de Casos de Pruebas Funcionales</li>
-<li>[ ]  Calidad del Software</li>
-<li>[ ]  Preparación de Sustentación</li>
+<li>[x]  Plan de Negocios</li>
+<li>[x]  Desarrollo de Código</li>
+<li>[x]  Diseño de Casos de Pruebas Funcionales</li>
+<li>[x]  Calidad del Software</li>
+<li>[x]  Preparación de Sustentación</li>
 </ul>
 
 # Plan de Negocio – Sprint 1
