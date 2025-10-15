@@ -97,7 +97,7 @@
 
 **Totales año 1**
 - Ingresos: 150,000,000 COP  
-- Egresos: 96,900,000 COP  
+- Egresos: 94,600,000 COP  
 - Resultado neto operación: 53,100,000 COP  
 - Capex / Pre-op (única vez): 69,500,000 COP  
 - Resultado acumulado año 1 (después de pre-op): −16,400,000 COP
