@@ -108,9 +108,9 @@
 - Payback total (recuperando pre-op): Mes 14–15, con retención ≥95% y 1–2 cuentas nuevas en H2.  
 - Gestión del margen: ante mayor uso de notificaciones, ofrecer upsell a Growth o bolsas prepagadas.
 
-## 2.5 Protocolo Pruebas De Usabilidad
+# 3 Protocolo Pruebas De Usabilidad
 
-# 1) Tareas planteadas (vinculadas a Historias de Usuario)
+## 3.1) Tareas planteadas (vinculadas a Historias de Usuario)
 
 ### Rol: Cliente
 
@@ -148,7 +148,7 @@ Proyección esperada: identifica motivos y volumen.
 
 ### Proyección esperada: localiza el pedido y verifica el estado sin pasos innecesarios.
 
-## 2) Hipótesis de prueba (por tarea/HU)
+## 3.2) Hipótesis de prueba (por tarea/HU)
 
 - H1 (T1 — HU‑1/2/4/6): El flujo desde enlace único se completa sin ambigüedad y dentro del tiempo objetivo.
 
@@ -161,3 +161,29 @@ Proyección esperada: identifica motivos y volumen.
 - H5 (T6 — HU‑11/12): El dashboard permite identificar motivos frecuentes sin capacitación adicional.
 
 - H6 (T8 — HU‑15/16/17): El agente obtiene trazabilidad completa (motivo, evidencia, estado) con una única búsqueda.
+
+## 3.3) Preguntas de investigación (alineadas a tareas/HU)
+
+Descubribilidad (T1): ¿Se identifica sin fricción el CTA de reprogramar/confirmar?
+
+Comprensión de errores (T1): ¿El mensaje al elegir fecha fuera del ANS se entiende y guía la corrección?
+
+Claridad de evidencia (T3): ¿Foto y nota explican la causa del fallo?
+
+Control operativo (T6/T7): ¿El panel permite detectar motivos y priorizar reintentos con rapidez?
+
+Trazabilidad (T8): ¿El agente accede a motivo, evidencia y estado sin pasos redundantes?
+
+3.4) Criterios de evaluación (medibles)
+
+Tasa de éxito por tarea: sin ayuda / con ayuda mínima.
+
+Tiempo objetivo:
+
+T1 ≤ 2 min, T2 ≤ 2 min, T3 ≤ 45 s, T4 ≤ 90 s, T5 ≤ 60 s, T6 ≤ 2 min, T7 ≤ 3 min, T8 ≤ 90 s.
+
+Errores: críticos / no críticos.
+
+Satisfacción posterior: Escala de Usabilidad del Sistema (EUS), UMUX‑Lite y Índice Neto de Promotores (INP) para clientes.
+
+Criterios para avanzar: Éxito ≥ 85% sin ayuda en T1, T4, T6, T8; EUS ≥ 68 o UMUX‑Lite ≥ 70.
