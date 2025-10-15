@@ -107,3 +107,57 @@
 - Break-even operativo: con costos fijos ≈ 7.0M y margen bruto medio ~60% (desde M7), se alcanza en Mes 5 (2 clientes Base).  
 - Payback total (recuperando pre-op): Mes 14–15, con retención ≥95% y 1–2 cuentas nuevas en H2.  
 - Gestión del margen: ante mayor uso de notificaciones, ofrecer upsell a Growth o bolsas prepagadas.
+
+### 2.5 Protocolo Pruebas De Usabilidad
+
+## 1) Tareas planteadas (vinculadas a Historias de Usuario)
+
+# Rol: Cliente
+
+- T1. Reprogramar desde enlace (SMS/WhatsApp Simulado en la plataforma) — HU‑1, HU‑2, HU‑4, HU‑6: abrir el enlace recibido, escoger fecha y franja horaria disponible y confirmar la reprogramación.
+
+Proyección esperada: reprograma dentro del Acuerdo de Nivel de Servicio (ANS).
+
+- T2. Modificar dirección de entrega — HU‑5: actualizar la dirección y validar que quede guardada.
+
+Proyección esperada: dirección válida registrada.
+
+- T3. Ver evidencia del fallo — HU‑17: abrir el pedido fallido y revisar foto y nota del repartidor como evidencias para el reporte.
+
+Proyección esperada: evidencia visible y comprensible.
+
+# Rol: Repartidor
+
+- T4. Registrar entrega fallida con motivo + foto — HU‑8, HU‑9, HU‑10: seleccionar motivo estándar, añadir nota y subir imagen.
+
+Proyección esperada: registro creado con campos obligatorios completos.
+
+- T5. Ver confirmación de reprogramación — HU‑3: visualizar que el pedido quedó reprogramado en la ruta.
+
+# Rol: Coordinador
+
+- T6. Analizar entregas fallidas de hoy — HU‑11, HU‑12: filtrar “fallidas hoy” e identificar top‑3 motivos.
+
+Proyección esperada: identifica motivos y volumen.
+
+- T7. Reordenar reintentos por ubicación — HU‑13: priorizar reintentos por sector y reasignar.
+
+# Rol: Servicio al cliente
+
+- T8. Consultar historial y estado de un pedido — HU‑15, HU‑16, HU‑17: buscar por código o teléfono, ver motivo, evidencia y estado; confirmar si está reprogramado.
+
+### Proyección esperada: localiza el pedido y verifica el estado sin pasos innecesarios.
+
+2) Hipótesis de prueba (por tarea/HU)
+
+- H1 (T1 — HU‑1/2/4/6): El flujo desde enlace único se completa sin ambigüedad y dentro del tiempo objetivo.
+
+- H2 (T2 — HU‑5): La modificación de dirección es entendible y la validación previene errores comunes.
+
+- H3 (T3 — HU‑17): La sección de evidencia (foto/nota) se encuentra y se interpreta sin ayuda.
+
+- H4 (T4 — HU‑8/9/10): Los motivos son claros y el registro con foto/nota se completa sin confusión.
+
+- H5 (T6 — HU‑11/12): El dashboard permite identificar motivos frecuentes sin capacitación adicional.
+
+- H6 (T8 — HU‑15/16/17): El agente obtiene trazabilidad completa (motivo, evidencia, estado) con una única búsqueda.
