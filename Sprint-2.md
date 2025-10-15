@@ -108,11 +108,11 @@
 - Payback total (recuperando pre-op): Mes 14–15, con retención ≥95% y 1–2 cuentas nuevas en H2.  
 - Gestión del margen: ante mayor uso de notificaciones, ofrecer upsell a Growth o bolsas prepagadas.
 
-### 2.5 Protocolo Pruebas De Usabilidad
+## 2.5 Protocolo Pruebas De Usabilidad
 
-## 1) Tareas planteadas (vinculadas a Historias de Usuario)
+# 1) Tareas planteadas (vinculadas a Historias de Usuario)
 
-# Rol: Cliente
+### Rol: Cliente
 
 - T1. Reprogramar desde enlace (SMS/WhatsApp Simulado en la plataforma) — HU‑1, HU‑2, HU‑4, HU‑6: abrir el enlace recibido, escoger fecha y franja horaria disponible y confirmar la reprogramación.
 
@@ -126,7 +126,7 @@ Proyección esperada: dirección válida registrada.
 
 Proyección esperada: evidencia visible y comprensible.
 
-# Rol: Repartidor
+### Rol: Repartidor
 
 - T4. Registrar entrega fallida con motivo + foto — HU‑8, HU‑9, HU‑10: seleccionar motivo estándar, añadir nota y subir imagen.
 
@@ -134,7 +134,7 @@ Proyección esperada: registro creado con campos obligatorios completos.
 
 - T5. Ver confirmación de reprogramación — HU‑3: visualizar que el pedido quedó reprogramado en la ruta.
 
-# Rol: Coordinador
+### Rol: Coordinador
 
 - T6. Analizar entregas fallidas de hoy — HU‑11, HU‑12: filtrar “fallidas hoy” e identificar top‑3 motivos.
 
@@ -142,13 +142,13 @@ Proyección esperada: identifica motivos y volumen.
 
 - T7. Reordenar reintentos por ubicación — HU‑13: priorizar reintentos por sector y reasignar.
 
-# Rol: Servicio al cliente
+### Rol: Servicio al cliente
 
 - T8. Consultar historial y estado de un pedido — HU‑15, HU‑16, HU‑17: buscar por código o teléfono, ver motivo, evidencia y estado; confirmar si está reprogramado.
 
 ### Proyección esperada: localiza el pedido y verifica el estado sin pasos innecesarios.
 
-2) Hipótesis de prueba (por tarea/HU)
+## 2) Hipótesis de prueba (por tarea/HU)
 
 - H1 (T1 — HU‑1/2/4/6): El flujo desde enlace único se completa sin ambigüedad y dentro del tiempo objetivo.
 
