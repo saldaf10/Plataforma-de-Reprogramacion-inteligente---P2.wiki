@@ -24,24 +24,27 @@
 
 ---
 
-# 9. Conclusión – Viabilidad del Proyecto (Sprint 3)
+# 9. Conclusión – Viabilidad del Proyecto
 
 ## 9.1 Viabilidad técnica
-- Cobertura del flujo crítico con HU del backlog: **fallo → evidencia (foto + comentario) → notificación → reprogramación (link/app) → visualización en ruta del repartidor → monitoreo del coordinador (dashboard/alertas) → exportación**.  
-- Arquitectura **sidecar** no intrusiva y controlada por roles. Riesgos técnicos con planes claros (R1, R3, R10). **Conclusión:** **viable**.
+La solución puede construirse y operarse con tecnología común en el sector (apps web/móvil, APIs y autenticación estándar). No exige cambiar el sistema logístico principal de la empresa: se conecta “al lado” y funciona como complemento. Esto reduce riesgos, tiempos de integración y costos de entrada. Con monitoreo básico y copias de seguridad, es factible mantenerla estable.
 
 ## 9.2 Viabilidad operativa
-- HU enfocadas en adopción de campo (ver reprogramadas, evidencia obligatoria), control del coordinador (dashboard, alertas, evidencias por intento) y trazabilidad (reportes).  
-- Playbooks y métricas permiten operar por ciudad/cohorte. **Conclusión:** **viable**, condicionada a adopción >70% en 30 días (R2).
+El flujo encaja con la operación diaria: cuando la entrega falla, se informa al cliente de inmediato y se propone una nueva fecha/hora; el equipo de campo ve esas reprogramaciones y la coordinación tiene un tablero para priorizar. Este cambio no requiere rediseñar procesos: se agrega una práctica clara (registrar el fallo, notificar y reprogramar) y se mide su cumplimiento. Con una inducción corta, el personal puede adoptarlo sin fricción.
 
 ## 9.3 Viabilidad económica
-- Modelo SaaS por plan **Base/Growth** + consumo de notificaciones; OPEX controlado y **break-even operativo** con ~2 clientes Base.  
-- Sensibilidad cubierta con bolsas/upsell (R9). **Conclusión:** **viable** dentro de los supuestos del Sprint 2.
+El modelo de suscripción mensual y cobro por uso de mensajes permite empezar con bajo compromiso y crecer según resultados. Para una operación típica, con dos clientes en el plan básico, se cubren costos fijos en pocos meses; a partir de ahí, la cuenta deja margen. El retorno total de la inversión inicial se alcanza en el horizonte de un año y algo más, siempre que se mantenga la retención y se sumen nuevas cuentas gradualmente.
 
-## 9.4 Juicio final
-- Con el backlog actual, el proyecto es **viable técnica, operativa y económicamente**.  
-- **Condiciones de éxito:** (i) adopción de repartidores y agentes ≥70% en 30 días; (ii) reducción de reprocesos ≥30% y NPS +15% en 90 días; (iii) gobernanza de riesgos en cadencia quincenal.  
-- **Próximo hito:** cerrar piloto en 2 ciudades con KPI verdes, publicar caso de estudio y preparar escalamiento.
+## 9.4 Juicio final de viabilidad
+El proyecto es **viable** porque:
+- Se integra sin tocar el sistema principal y usa tecnología conocida (barrera técnica baja).
+- Encaja con la rutina de reparto y coordinación (barrera operativa baja).
+- Presenta una relación costo–beneficio favorable y escalable por clientes/ciudades (barrera financiera manejable).
+
+**Condiciones de éxito recomendadas:**  
+1) Lograr que el personal use la herramienta de forma consistente el primer mes.  
+2) Reducir entregas fallidas de manera visible en el primer trimestre.  
+3) Mantener una comunicación clara con clientes y un seguimiento mensual de indicadores para ajustar el servicio.
 
 
 # Pruebas de Usabilidad - Sprint 3
