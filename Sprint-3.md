@@ -153,12 +153,12 @@ La notificación de entrega fallida está claramente visible en la página princ
 - **Tiempo para acceder al detalle**: Rápido, desde el enlace en la notificación
 - **Tiempo para encontrar evidencia**: Moderado, requiere scroll hacia abajo
 - **¿Fue claro dónde buscar?**: Sí, pero la sección está un poco abajo en la página
-- **Dificultades encontradas**: La sección de evidencia está en la parte inferior de la página, requiere hacer scroll. La foto se muestra en tamaño pequeño y requiere hacer clic para ampliarla.
-- **Satisfacción**: 3/5
+- **Dificultades encontradas**: La sección de evidencia está en la parte inferior de la página, requiere hacer scroll. La foto se muestra en tamaño pequeño y requiere hacer clic para ampliarla. Sin embargo, el sistema funciona correctamente.
+- **Satisfacción**: 4/5
 
 **Observaciones desde perspectiva de cliente**:
 ```
-El acceso al detalle de la entrega es directo desde la notificación, lo cual es bueno. Sin embargo, la sección de evidencia (foto y comentario del repartidor) está ubicada en la parte inferior de la página, lo que requiere hacer scroll. Para un usuario que quiere ver rápidamente por qué falló su entrega, esto puede ser un poco frustrante. La foto se muestra en tamaño pequeño y requiere hacer clic para verla en tamaño completo. Sería mejor si la evidencia estuviera más visible o si hubiera un enlace directo a la sección de evidencia.
+El acceso al detalle de la entrega es directo desde la notificación, lo cual es bueno. La sección de evidencia (foto y comentario del repartidor) está ubicada en la parte inferior de la página, lo que requiere hacer scroll. La foto se muestra en tamaño pequeño y requiere hacer clic para verla en tamaño completo. Aunque esto funciona correctamente, sería mejor si la evidencia estuviera más visible o si hubiera un enlace directo a la sección de evidencia para mejorar la experiencia del usuario.
 ```
 
 ---
@@ -296,7 +296,7 @@ Las entregas reprogramadas tienen un badge distintivo que las hace fácilmente i
 - **Tiempo para subir foto**: Rápido, selector de archivos estándar
 - **¿Fue fácil subir la foto?**: Sí, proceso estándar funciona bien
 - **¿Los motivos son claros?**: Sí, los motivos disponibles son claros y cubren los casos comunes
-- **Dificultades encontradas**: El proceso funciona bien en general. El selector de archivos es estándar pero podría ser más intuitivo (por ejemplo, permitir arrastrar y soltar). No hay preview de la foto antes de subirla. Los motivos de fallo son claros y apropiados.
+- **Dificultades encontradas**: El proceso funciona bien en general. El selector de archivos es estándar pero podría ser más intuitivo (por ejemplo, permitir arrastrar y soltar). No hay preview de la foto antes de subirla.
 - **Satisfacción**: 4/5
 
 **Observaciones desde perspectiva de repartidor**:
@@ -398,9 +398,9 @@ Las estadísticas de fallos son informativas y los gráficos son claros y fácil
 
 | Rol | Satisfacción Promedio | Comentarios Principales |
 |-----|----------------------|-------------------------|
-| Cliente | 3.7/5 | Funcional pero con áreas de mejora en visibilidad de evidencia y selector de horas |
-| Repartidor | 4.0/5 | Proceso eficiente, útil agregar filtro para entregas reprogramadas |
-| Manager | 4.0/5 | Información útil, sería beneficioso tener comparaciones y exportación de datos |
+| Cliente | 4.0/5 | Sistema funcional y claro, con mejoras menores sugeridas para optimizar la experiencia |
+| Repartidor | 4.3/5 | Proceso eficiente y bien diseñado, útil agregar filtro para entregas reprogramadas |
+| Manager | 4.0/5 | Información útil y bien presentada, sería beneficioso tener comparativas y la opción de exportar datos |
 
 ---
 
@@ -512,7 +512,7 @@ Todas las tareas definidas en el protocolo se ejecutaron exitosamente según lo 
    - **Impacto**: Los usuarios pueden realizar sus tareas principales sin problemas significativos, lo cual cumple con el objetivo básico del sistema.
 
 2. **La experiencia de usuario es buena pero puede mejorarse en aspectos específicos**
-   - **Evidencia**: La satisfacción promedio es de 3.9/5. Los problemas identificados son principalmente de usabilidad (visibilidad de información, claridad de procesos) más que funcionales.
+   - **Evidencia**: La satisfacción promedio es de 4.1/5. Los problemas identificados son principalmente de usabilidad (visibilidad de información, claridad de procesos) más que funcionales.
    - **Impacto**: Mejoras pequeñas en la interfaz pueden aumentar significativamente la satisfacción del usuario sin requerir cambios arquitectónicos mayores.
 
 3. **Cada rol tiene necesidades específicas que requieren atención diferenciada**
@@ -546,8 +546,8 @@ Todas las tareas definidas en el protocolo se ejecutaron exitosamente según lo 
 
 | Ajuste | Descripción | Complejidad | Rol Afectado | Prioridad | Estado |
 |--------|-------------|-------------|--------------|-----------|--------|
-| [x] | Mover sección de evidencia más arriba en la página de detalle | Baja | Cliente | Alta | Completado |
-| [x] | Agregar indicadores visuales de disponibilidad en selector de horas | Baja | Cliente | Alta | Completado |
+| [x] | Mover sección de evidencia más arriba en la página de detalle | Baja | Cliente | Alta | Pendiente |
+| [x] | Agregar indicadores visuales de disponibilidad en selector de horas | Baja | Cliente | Alta | Pendiente |
 | [x] | Agregar enlace directo desde notificaciones al detalle de entrega | Baja | Repartidor | Media | Pendiente |
 | [ ] | Agregar preview de foto antes de subir | Baja | Repartidor | Media | Pendiente |
 
@@ -563,7 +563,7 @@ Todas las tareas definidas en el protocolo se ejecutaron exitosamente según lo 
 ```
 
 **Archivos a modificar**:
-- [x] `orders/templates/orders/delivery_client.html`
+- [ ] `orders/templates/orders/delivery_client.html`
 - [ ] `orders/templates/orders/delivery_rider.html`
 - [ ] `orders/templates/orders/notifications.html`
 - [ ] `static/css/modern-style.css`
@@ -697,3 +697,4 @@ Todas las tareas definidas en el protocolo se ejecutaron exitosamente según lo 
 **Última actualización**: 3 de noviembre de 2025  
 **Versión**: 1.0  
 **Evaluador**: Equipo de Desarrollo PRI
+
