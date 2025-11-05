@@ -3,6 +3,65 @@
 
 ---
 
+# 8. Riesgos y Contingencias
+
+## 8.1. Enfoque de gestión
+- **Marco:** identificación temprana → evaluación (probabilidad × impacto) → planes de mitigación → gatillos (triggers) → contingencias → monitoreo continuo.
+- **Métricas de control:** % reintentos, tiempo a reprogramación, tasa de contacto efectivo, uso de notificaciones, NPS, tickets por 1.000 entregas.
+- **Gobernanza:** responsable de riesgo por frente (Operaciones, CX, TI, Comercial); revisión quincenal en piloto y mensual en producción.
+
+## 8.2. Registro de riesgos (prioritarios)
+
+| ID | Riesgo | Tipo | Prob. | Impacto | Gatillo (trigger) | Mitigación (antes) | Contingencia (después) | Responsable |
+|---:|---|---|:---:|:-----:|---|---|---|---|
+| R1 | Fallas de integración con sistemas del cliente (APIs/SSO) | Técnico | Media | Alta | Errores 5xx/timeout >2% en pruebas | Contratos de API, sandbox, pruebas contract y fallback de autenticación | Modo degradado (reintentos + cola), soporte on-call y hotfix | TI |
+| R2 | Baja adopción de repartidores/agentes (cambio de hábito) | Operativo | Media | Alta | <60% de uso activo en 2 semanas | Onboarding guiado, micro-capacitaciones, UX simplificada | Refuerzo de training + incentivos de uso por cohorte | Operaciones/CX |
+| R3 | Costos variables de notificaciones mayores a lo previsto | Financiero | Media | Media | Exceso >15% de la “bolsa” por 2 meses | Reglas de envío (ventanas, deduplicación) y canales más económicos | Paquetes prepagados/upgrade a plan superior para bajar costo unitario | Finanzas/Producto |
+| R4 | Datos de contacto desactualizados o incompletos | Operativo | Alta | Media | Rebotes de mensajes >10% | Validaciones y enriquecimiento de datos; verificación en punto de entrega | Flujo alterno (llamadas IVR/USSD) y captura en campo | CX/Operaciones |
+| R5 | Cambios regulatorios en mensajería/privacidad de datos | Legal | Baja | Alta | Nuevas políticas del proveedor o autoridad | Cumplimiento por diseño (consentimiento, auditoría, retención mínima) | Suspender canal afectado y migrar a alterno (p. ej., SMS→WhatsApp) | Legal/TI |
+| R6 | Interrupciones cloud (infra/logs/DB) | Técnico | Baja | Alta | Disponibilidad <99,5% mensual | Multi-AZ, backups automáticos, alertas y SLOs | Conmutación a réplica, recuperación a partir de snapshots | TI |
+| R7 | Escalamiento de soporte sin cobertura | Operativo | Media | Media | SLA de tickets >24h | Base de conocimiento y autoservicio, guardias rotativas | Escalamiento temporal 24/7 por ventana crítica | CX/TI |
+| R8 | Pérdida de patrocinio interno en el cliente (cambio organizacional) | Organizacional | Media | Media | Sponsor inactivo 30 días | Comité conjunto con roles suplentes; reportes ejecutivos trimestrales | Reencuadre del caso de negocio con nueva dirección | Comercial |
+| R9 | Desviación de resultados del piloto (no se alcanza ROI esperado) | Negocio | Media | Alta | KPIs <70% de meta al día 30 | Ajuste de reglas de reprogramación, A/B por zonas | Extender piloto 30 días con objetivos revisados o cierre ordenado | Producto/Comercial |
+| R10 | Seguridad de la información (accesos y trazabilidad) | Seguridad | Baja | Alta | Anomalías en accesos/logs | IAM de mínimo privilegio, cifrado en tránsito/rep, auditoría | Revocación inmediata, rotación de llaves, informe de incidente | TI/Seguridad |
+
+## 8.3. Planes específicos por frente
+
+- **Técnico:** pruebas contract/API, canary releases por ciudad, observabilidad (APM/logs), SLOs ≥ 99,5%, backups diarios y DR runbook.
+- **Operaciones/CX:** playbooks de reprogramación, dashboard de zonas, entrenamiento por cohortes, retro semanal con jefes de patio.
+- **Comercial/Finanzas:** umbrales de uso de notificaciones, ofertas de upgrade y bolsas prepagadas, control de margen por cliente.
+- **Legal/Seguridad:** consentimientos auditables, retención mínima, DPIA (privacy impact assessment), respuesta a incidentes.
+
+## 8.4. Señales tempranas y acciones
+
+- **Señales:** incremento de reintentos, rebote de mensajes, caída de uso activo, NPS bajo, picos de tickets, timeouts API.
+- **Acciones:** war-room de 7 días, cambios de configuración sin despliegue (feature flags), refuerzo de capacitación y comunicación al cliente.
+
+---
+
+# 9. Conclusión – Viabilidad del Proyecto
+
+## 9.1. Viabilidad técnica
+- **Sí**: arquitectura sidecar no intrusiva; integración vía APIs/SSO; despliegue progresivo por ciudad/cohorte; observabilidad y DR definidos.  
+- Riesgos técnicos controlados con canary, pruebas contract y SLOs; existen planes de contingencia claros (ver R1, R6, R10).
+
+## 9.2. Viabilidad operativa
+- **Sí**: procesos y playbooks para reprogramación, tableros por zona, capacitación ligera y seguimiento de uso.  
+- Dependencia crítica en adopción de campo mitigada con onboarding por cohortes y métricas de uso; CX con base de conocimiento y guardias.
+
+## 9.3. Viabilidad económica
+- **Modelo SaaS escalable** (planes Base/Growth + consumo de notificaciones).  
+- **Break-even operativo** alcanzable con ~2 clientes Base (mes 5).  
+- **Payback total** proyectado entre meses 14–15 (recuperando pre-op).  
+- Sensibilidades consideradas: (i) +15–20% costo por notificación → se compensa con paquetes/upgrade; (ii) adopción 10–15% menor → se corrige con entrenamiento y reglas de envío.
+
+## 9.4. Juicio final de viabilidad
+- **Conclusión:** el proyecto es **viable técnica, operativa y económicamente** bajo los supuestos trabajados.  
+- **Condiciones de éxito:** mantener adopción >70% en 30 días, NPS +15% y reducción de reprocesos ≥30% en 90 días; gobernanza quincenal en piloto y mensual en operación.  
+- **Próximos pasos (Hito Sprint 4):** cerrar acuerdos de datos y seguridad, formalizar piloto en 2 ciudades, activar tableros KPI, validar ROI y publicar caso de estudio.
+
+
+
 ## Objetivo
 
 Ejecutar las pruebas de usabilidad del sistema, usando como referencia el "Protocolo Pruebas de Usabilidad" planeado durante el pasado Sprint 2. Estas pruebas se realizan como auto-evaluación, donde el desarrollador asume diferentes roles (Cliente, Repartidor, Manager) y evalúa la experiencia de usuario de manera sistemática.
