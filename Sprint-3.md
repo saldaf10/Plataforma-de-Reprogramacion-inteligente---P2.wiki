@@ -1,64 +1,50 @@
 # Pruebas de Usabilidad - Sprint 3
 ## Guía y Resultados
 
----
+# 8. Riesgos y Contingencias (basado en el backlog)
 
-# 8. Riesgos y Contingencias
+**Enfoque:** identificar → evaluar (prob. × impacto) → mitigar → contingenciar → monitorear por sprint.  
+**KPIs de alerta:** % reintentos, tiempo a reprogramación, uso activo por rol, tasa de rebote de notificaciones, NPS, tickets/1.000 entregas.
 
-## 8.1. Enfoque de gestión
-- **Marco:** identificación temprana → evaluación (probabilidad × impacto) → planes de mitigación → gatillos (triggers) → contingencias → monitoreo continuo.
-- **Métricas de control:** % reintentos, tiempo a reprogramación, tasa de contacto efectivo, uso de notificaciones, NPS, tickets por 1.000 entregas.
-- **Gobernanza:** responsable de riesgo por frente (Operaciones, CX, TI, Comercial); revisión quincenal en piloto y mensual en producción.
+## 8.1 Registro de riesgos priorizados
 
-## 8.2. Registro de riesgos (prioritarios)
+| ID | Riesgo | Relación con HU del backlog | Prob. | Impacto | Trigger (señal) | Mitigación (antes) | Contingencia (después) | Responsable |
+|---:|---|---|---:|---:|---|---|---|---|
+| R1 | Fallas de autenticación/roles | HU: iniciar sesión por rol (cliente, repartidor, coordinador) | M | A | Logins fallidos >5% / día | Pruebas contract + RBAC mínimo privilegio | Bypass controlado sólo a vistas públicas y soporte on-call | TI |
+| R2 | Baja adopción de repartidores | HU: ver reprogramadas en ruta; tomar foto evidencia; comentar motivo de fallo | M | A | Uso activo <60% en 2 semanas | Onboarding por cohortes + UI simplificada | Incentivos de uso y acompañamiento en campo 1 semana | Operaciones |
+| R3 | Notificaciones no entregadas o duplicadas | HU: notificar cliente (fallo y reprogramación); confirmar recepción | M | A | Rebote >10% o duplicado >3% | Deduplicación, ventanas horarias y fallback canal | Paquetes prepagados, cambio de canal (SMS↔WA) y reenviar lote crítico | Producto/CX |
+| R4 | Datos del cliente incompletos para reprogramar | HU: reprogramar desde link/app | A | M | Errores “dato faltante” >5% | Validación previa + enriquecimiento de datos | Flujo alternate por call center/IVR | CX |
+| R5 | Evidencia insuficiente del intento fallido | HU: foto del lugar; comentario del motivo | M | M | Reclamos por “no intento” >2% | Reglas de captura obligatoria (foto + texto) | Auditoría por muestreo y refuerzo de capacitación | Operaciones |
+| R6 | Dashboard sin valor accionable | HU: dashboard de coordinador; estadísticas de causas | M | M | No se usan vistas clave 14 días | Co-diseño con coordinadores + métricas útiles (top causas/zonas) | Iteración rápida: quitar ruido y priorizar 5 tarjetas clave | Producto |
+| R7 | Alertas de zonas no operables (ruido) | HU: alertas de zonas | M | M | >20% falsas alarmas | Umbrales con histéresis y quiet hours | Silenciar temporal por zona + revisión de reglas | TI/Operaciones |
+| R8 | Exportación de reportes con datos sensibles | HU: descargar reportes Excel/PDF | B | A | Acceso no autorizado detectado | Enmascaramiento y perfiles de exportación | Revocar accesos, rotar llaves y rastro de auditoría | Seguridad |
+| R9 | Costos de notificación por encima de lo previsto | HU: notificaciones masivas | M | M | +15% sobre presupuesto 2 meses | Políticas de envío y compresión de eventos | Upsell a plan superior o compra de bolsas | Finanzas |
+| R10 | Latencia/caídas en hora pico | Todas las HU transaccionales | B | A | SLO <99.5% o p95 >800 ms | Autoescalado, cachés y colas | Degradación controlada y reintentos con backoff | TI |
 
-| ID | Riesgo | Tipo | Prob. | Impacto | Gatillo (trigger) | Mitigación (antes) | Contingencia (después) | Responsable |
-|---:|---|---|:---:|:-----:|---|---|---|---|
-| R1 | Fallas de integración con sistemas del cliente (APIs/SSO) | Técnico | Media | Alta | Errores 5xx/timeout >2% en pruebas | Contratos de API, sandbox, pruebas contract y fallback de autenticación | Modo degradado (reintentos + cola), soporte on-call y hotfix | TI |
-| R2 | Baja adopción de repartidores/agentes (cambio de hábito) | Operativo | Media | Alta | <60% de uso activo en 2 semanas | Onboarding guiado, micro-capacitaciones, UX simplificada | Refuerzo de training + incentivos de uso por cohorte | Operaciones/CX |
-| R3 | Costos variables de notificaciones mayores a lo previsto | Financiero | Media | Media | Exceso >15% de la “bolsa” por 2 meses | Reglas de envío (ventanas, deduplicación) y canales más económicos | Paquetes prepagados/upgrade a plan superior para bajar costo unitario | Finanzas/Producto |
-| R4 | Datos de contacto desactualizados o incompletos | Operativo | Alta | Media | Rebotes de mensajes >10% | Validaciones y enriquecimiento de datos; verificación en punto de entrega | Flujo alterno (llamadas IVR/USSD) y captura en campo | CX/Operaciones |
-| R5 | Cambios regulatorios en mensajería/privacidad de datos | Legal | Baja | Alta | Nuevas políticas del proveedor o autoridad | Cumplimiento por diseño (consentimiento, auditoría, retención mínima) | Suspender canal afectado y migrar a alterno (p. ej., SMS→WhatsApp) | Legal/TI |
-| R6 | Interrupciones cloud (infra/logs/DB) | Técnico | Baja | Alta | Disponibilidad <99,5% mensual | Multi-AZ, backups automáticos, alertas y SLOs | Conmutación a réplica, recuperación a partir de snapshots | TI |
-| R7 | Escalamiento de soporte sin cobertura | Operativo | Media | Media | SLA de tickets >24h | Base de conocimiento y autoservicio, guardias rotativas | Escalamiento temporal 24/7 por ventana crítica | CX/TI |
-| R8 | Pérdida de patrocinio interno en el cliente (cambio organizacional) | Organizacional | Media | Media | Sponsor inactivo 30 días | Comité conjunto con roles suplentes; reportes ejecutivos trimestrales | Reencuadre del caso de negocio con nueva dirección | Comercial |
-| R9 | Desviación de resultados del piloto (no se alcanza ROI esperado) | Negocio | Media | Alta | KPIs <70% de meta al día 30 | Ajuste de reglas de reprogramación, A/B por zonas | Extender piloto 30 días con objetivos revisados o cierre ordenado | Producto/Comercial |
-| R10 | Seguridad de la información (accesos y trazabilidad) | Seguridad | Baja | Alta | Anomalías en accesos/logs | IAM de mínimo privilegio, cifrado en tránsito/rep, auditoría | Revocación inmediata, rotación de llaves, informe de incidente | TI/Seguridad |
-
-## 8.3. Planes específicos por frente
-
-- **Técnico:** pruebas contract/API, canary releases por ciudad, observabilidad (APM/logs), SLOs ≥ 99,5%, backups diarios y DR runbook.
-- **Operaciones/CX:** playbooks de reprogramación, dashboard de zonas, entrenamiento por cohortes, retro semanal con jefes de patio.
-- **Comercial/Finanzas:** umbrales de uso de notificaciones, ofertas de upgrade y bolsas prepagadas, control de margen por cliente.
-- **Legal/Seguridad:** consentimientos auditables, retención mínima, DPIA (privacy impact assessment), respuesta a incidentes.
-
-## 8.4. Señales tempranas y acciones
-
-- **Señales:** incremento de reintentos, rebote de mensajes, caída de uso activo, NPS bajo, picos de tickets, timeouts API.
-- **Acciones:** war-room de 7 días, cambios de configuración sin despliegue (feature flags), refuerzo de capacitación y comunicación al cliente.
+**Escala:** Probabilidad (B/M/A), Impacto (M/A). Revisión quincenal en piloto y mensual en producción.
 
 ---
 
-# 9. Conclusión – Viabilidad del Proyecto
+# 9. Conclusión – Viabilidad del Proyecto (Sprint 3)
 
-## 9.1. Viabilidad técnica
-- **Sí**: arquitectura sidecar no intrusiva; integración vía APIs/SSO; despliegue progresivo por ciudad/cohorte; observabilidad y DR definidos.  
-- Riesgos técnicos controlados con canary, pruebas contract y SLOs; existen planes de contingencia claros (ver R1, R6, R10).
+## 9.1 Viabilidad técnica
+- Cobertura del flujo crítico con HU del backlog: **fallo → evidencia (foto + comentario) → notificación → reprogramación (link/app) → visualización en ruta del repartidor → monitoreo del coordinador (dashboard/alertas) → exportación**.  
+- Arquitectura **sidecar** no intrusiva y controlada por roles. Riesgos técnicos con planes claros (R1, R3, R10). **Conclusión:** **viable**.
 
-## 9.2. Viabilidad operativa
-- **Sí**: procesos y playbooks para reprogramación, tableros por zona, capacitación ligera y seguimiento de uso.  
-- Dependencia crítica en adopción de campo mitigada con onboarding por cohortes y métricas de uso; CX con base de conocimiento y guardias.
+## 9.2 Viabilidad operativa
+- HU enfocadas en adopción de campo (ver reprogramadas, evidencia obligatoria), control del coordinador (dashboard, alertas, evidencias por intento) y trazabilidad (reportes).  
+- Playbooks y métricas permiten operar por ciudad/cohorte. **Conclusión:** **viable**, condicionada a adopción >70% en 30 días (R2).
 
-## 9.3. Viabilidad económica
-- **Modelo SaaS escalable** (planes Base/Growth + consumo de notificaciones).  
-- **Break-even operativo** alcanzable con ~2 clientes Base (mes 5).  
-- **Payback total** proyectado entre meses 14–15 (recuperando pre-op).  
-- Sensibilidades consideradas: (i) +15–20% costo por notificación → se compensa con paquetes/upgrade; (ii) adopción 10–15% menor → se corrige con entrenamiento y reglas de envío.
+## 9.3 Viabilidad económica
+- Modelo SaaS por plan **Base/Growth** + consumo de notificaciones; OPEX controlado y **break-even operativo** con ~2 clientes Base.  
+- Sensibilidad cubierta con bolsas/upsell (R9). **Conclusión:** **viable** dentro de los supuestos del Sprint 2.
 
-## 9.4. Juicio final de viabilidad
-- **Conclusión:** el proyecto es **viable técnica, operativa y económicamente** bajo los supuestos trabajados.  
-- **Condiciones de éxito:** mantener adopción >70% en 30 días, NPS +15% y reducción de reprocesos ≥30% en 90 días; gobernanza quincenal en piloto y mensual en operación.  
-- **Próximos pasos (Hito Sprint 4):** cerrar acuerdos de datos y seguridad, formalizar piloto en 2 ciudades, activar tableros KPI, validar ROI y publicar caso de estudio.
+## 9.4 Juicio final
+- Con el backlog actual, el proyecto es **viable técnica, operativa y económicamente**.  
+- **Condiciones de éxito:** (i) adopción de repartidores y agentes ≥70% en 30 días; (ii) reducción de reprocesos ≥30% y NPS +15% en 90 días; (iii) gobernanza de riesgos en cadencia quincenal.  
+- **Próximo hito:** cerrar piloto en 2 ciudades con KPI verdes, publicar caso de estudio y preparar escalamiento.
+
+
 
 
 
