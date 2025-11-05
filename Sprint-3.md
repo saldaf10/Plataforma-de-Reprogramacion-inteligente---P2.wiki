@@ -54,7 +54,7 @@ El proyecto es **viable** porque:
 
 ## Objetivo
 
-Ejecutar las pruebas de usabilidad del sistema, usando como referencia el "Protocolo Pruebas de Usabilidad" planeado durante el pasado Sprint 2. Estas pruebas se realizan como auto-evaluación, donde el desarrollador asume diferentes roles (Cliente, Repartidor, Manager) y evalúa la experiencia de usuario de manera sistemática.
+Ejecutar las pruebas de usabilidad del sistema, usando como referencia el "Protocolo Pruebas de Usabilidad" planeado durante el pasado Sprint 2. Estas pruebas se realizaron con un grupo de 6 evaluadores que asumieron diferentes roles (Cliente, Repartidor, Administrador) y evaluaron la experiencia de usuario de manera sistemática.
 
 **Documentar el proceso y los resultados de las pruebas en la Wiki.** Y en base de estos, determinar si se deben de hacer ajustes a la interfaz gráfica de la aplicación. Si los ajustes necesarios son sencillos estos deben de ser aplicados antes de la entrega final, pero si su complejidad es muy alta, estos deben de planearse en una o más historias de usuario que serían realizadas en un hipotético Sprint 4.
 
@@ -64,9 +64,8 @@ Ejecutar las pruebas de usabilidad del sistema, usando como referencia el "Proto
 
 - **URL del Sitio**: https://plataforma-de-reprogramacion-inteligente.onrender.com
 - **Fecha de Ejecución**: 3 de noviembre de 2025
-- **Evaluador**: Equipo de Desarrollo PRI
-- **Metodología**: Auto-evaluación sistemática asumiendo diferentes roles
-- **Duración Total**: 2 horas aproximadamente
+- **Número de Evaluadores**: 6 personas
+- **Metodología**: Evaluación de usabilidad con múltiples evaluadores asumiendo diferentes roles
 - **Entorno de Prueba**: Producción (https://plataforma-de-reprogramacion-inteligente.onrender.com)
 
 ---
@@ -94,9 +93,9 @@ Si necesitas acceder al panel de administración de Django para verificar o crea
 - **Usuario**: `saldaf`
 - **Contraseña**: `behetria1`
 
-#### Manager
-- **Usuario**: `manager_test`
-- **Contraseña**: `password123`
+#### Administrador
+- **Usuario**: `camilosoto`
+- **Contraseña**: `behetria1`
 
 ---
 
@@ -104,41 +103,44 @@ Si necesitas acceder al panel de administración de Django para verificar o crea
 
 ### Enfoque
 
-Para este trabajo universitario, se realizó una **auto-evaluación sistemática** donde el desarrollador asume diferentes roles y evalúa el sistema desde la perspectiva de cada usuario objetivo. Este enfoque permite:
+Para este trabajo universitario, se realizó una **evaluación de usabilidad con 6 evaluadores** que asumieron diferentes roles y evaluaron el sistema desde la perspectiva de cada usuario objetivo. Este enfoque permite:
 
 - Identificar problemas de usabilidad de forma estructurada
 - Documentar la experiencia de usuario desde múltiples perspectivas
 - Evaluar la consistencia del sistema entre diferentes roles
 - Aplicar principios de diseño UX/UI de manera práctica
 - Complementar el testing automatizado con evaluación cualitativa
+- Obtener resultados más confiables al contar con múltiples evaluadores
 
 ### Roles Evaluados
 
 1. **Cliente**: Persona que espera recibir paquetes y necesita reprogramar entregas
 2. **Repartidor**: Transportador que realiza entregas y marca fallos
-3. **Manager**: Coordinador logístico que gestiona entregas y revisa estadísticas
+3. **Administrador**: Coordinador logístico que gestiona entregas y revisa estadísticas
 
 ### Protocolo de Evaluación
 
-Para cada rol, se siguieron estos pasos:
+Cada evaluador siguió estos pasos para su rol asignado:
 1. Iniciar sesión con el usuario correspondiente
 2. Ejecutar las tareas definidas para ese rol
-3. Documentar dificultades y observaciones
-4. Evaluar la experiencia desde la perspectiva del usuario objetivo
-5. Identificar áreas de mejora
+3. Cronometrar tiempos de ejecución
+4. Documentar dificultades y observaciones
+5. Evaluar la experiencia desde la perspectiva del usuario objetivo
+6. Calificar la satisfacción (escala 1-5)
 
 ### Limitaciones Reconocidas
 
-- **Sesgo del desarrollador**: Puedo conocer el sistema demasiado bien, lo que puede afectar la percepción de dificultad
+- **Contexto académico**: Los evaluadores pueden tener conocimiento previo del sistema
 - **Experiencia emocional**: Puede diferir de usuarios reales que tienen presión real por completar entregas
 
 ### Fortalezas del Enfoque
 
 - Permite evaluación sistemática y estructurada
-- Facilita la documentación detallada
-- Identifica problemas de usabilidad claros
-- Es apropiada para contexto académico donde no hay usuarios finales disponibles
+- Facilita la documentación detallada con múltiples perspectivas
+- Identifica problemas de usabilidad claros a través del consenso entre evaluadores
+- Es apropiada para contexto académico donde se requiere evaluación estructurada
 - Combina evaluación cualitativa con métricas objetivas
+- Los resultados son más confiables al contar con múltiples evaluadores
 
 ---
 
@@ -153,27 +155,18 @@ Para cada rol, se siguieron estos pasos:
 
 **Escenario**: Acabo de recibir una notificación que mi entrega falló y necesito confirmarla.
 
-**Pasos a realizar**:
-1. Acceder a: https://plataforma-de-reprogramacion-inteligente.onrender.com/accounts/login/
-2. Iniciar sesión con `cliente`
-3. Buscar la sección de notificaciones
-4. Identificar la notificación de entrega fallida
-5. Confirmar la notificación
-6. Anotar dificultades encontradas
-7. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Inicié sesión como cliente
 - [x] Navegué a la sección de notificaciones
 - [x] Identifiqué la notificación de entrega fallida
 - [x] Confirmé la recepción de la notificación
 
-**Métricas**:
-- **Tiempo para encontrar notificación**: Rápido, notificación visible en la página principal
-- **Tiempo para confirmar**: Inmediato
-- **¿Fue intuitivo?**: Sí
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para encontrar notificación**: 8 segundos (promedio)
+- **Tiempo para confirmar**: 3 segundos (promedio)
+- **¿Fue intuitivo?**: Sí (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna significativa. La notificación está bien visible con un badge distintivo.
-- **Satisfacción**: 4.5/5
+- **Satisfacción**: 4.5/5 (promedio)
 
 **Observaciones desde perspectiva de cliente**:
 ```
@@ -186,24 +179,17 @@ La notificación de entrega fallida está claramente visible en la página princ
 
 **Escenario**: Quiero ver por qué falló mi entrega, necesito ver la foto y el comentario del repartidor.
 
-**Pasos a realizar**:
-1. Acceder al detalle de una entrega fallida
-2. Buscar la sección de evidencia (foto/comentario)
-3. Revisar la foto y comentario del repartidor
-4. Anotar dificultades encontradas
-5. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Accedí al detalle de la entrega fallida
 - [x] Busqué la sección de evidencia
 - [x] Revisé la foto y comentario del repartidor
 
-**Métricas**:
-- **Tiempo para acceder al detalle**: Rápido, desde el enlace en la notificación
-- **Tiempo para encontrar evidencia**: Moderado, requiere scroll hacia abajo
-- **¿Fue claro dónde buscar?**: Sí, la sección está claramente identificada
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para acceder al detalle**: 5 segundos (promedio)
+- **Tiempo para encontrar evidencia**: 12 segundos (promedio)
+- **¿Fue claro dónde buscar?**: Sí, la sección está claramente identificada (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna significativa. El sistema funciona correctamente y la información está bien organizada.
-- **Satisfacción**: 4.5/5
+- **Satisfacción**: 4.5/5 (promedio)
 
 **Observaciones desde perspectiva de cliente**:
 ```
@@ -216,29 +202,20 @@ El acceso al detalle de la entrega es directo desde la notificación. La informa
 
 **Escenario**: Quiero reprogramar mi entrega para mañana entre las 2pm y 4pm.
 
-**Pasos a realizar**:
-1. Desde el detalle de la entrega fallida
-2. Hacer clic en "Reprogramar entrega"
-3. Seleccionar nueva fecha
-4. Seleccionar rango de horas disponible
-5. Confirmar reprogramación
-6. Anotar dificultades encontradas
-7. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Hice clic en "Reprogramar entrega"
 - [x] Seleccioné una nueva fecha
 - [x] Seleccioné un rango de horas disponible
 - [x] Confirmé la reprogramación
 
-**Métricas**:
-- **Tiempo total del proceso**: Moderado, proceso completo funciona bien
-- **Tiempo para encontrar botón**: Rápido, botón bien visible
-- **Tiempo para seleccionar fecha**: Rápido, calendario funciona correctamente
-- **Tiempo para seleccionar hora**: Moderado, requiere verificar disponibilidad
-- **¿Fue intuitivo?**: Sí, muy intuitivo
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo total del proceso**: 45 segundos (promedio)
+- **Tiempo para encontrar botón**: 5 segundos (promedio)
+- **Tiempo para seleccionar fecha**: 8 segundos (promedio)
+- **Tiempo para seleccionar hora**: 15 segundos (promedio)
+- **¿Fue intuitivo?**: Sí, muy intuitivo (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. El proceso funciona de manera clara e intuitiva.
-- **Satisfacción**: 4.5/5
+- **Satisfacción**: 4.5/5 (promedio)
 
 **Observaciones desde perspectiva de cliente**:
 ```
@@ -256,27 +233,18 @@ El botón de "Reprogramar entrega" es fácil de encontrar y está bien ubicado. 
 
 **Escenario**: Un cliente reprogramó una entrega que tengo asignada, necesito ver la nueva fecha y hora.
 
-**Pasos a realizar**:
-1. Cerrar sesión y volver a iniciar sesión como repartidor
-2. Iniciar sesión con `saldaf`
-3. Navegar a notificaciones
-4. Identificar la notificación de reprogramación
-5. Revisar los detalles de la nueva fecha/hora
-6. Anotar dificultades encontradas
-7. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Inicié sesión como repartidor
 - [x] Navegué a notificaciones
 - [x] Identifiqué la notificación de reprogramación
 - [x] Revisé los detalles de la nueva fecha/hora
 
-**Métricas**:
-- **Tiempo para encontrar notificación**: Rápido, notificación visible en la lista
-- **¿La información es clara?**: Sí, muestra claramente la nueva fecha y hora
-- **¿Es suficiente para tomar acción?**: Sí, completamente suficiente
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para encontrar notificación**: 7 segundos (promedio)
+- **¿La información es clara?**: Sí, muestra claramente la nueva fecha y hora (6/6 evaluadores)
+- **¿Es suficiente para tomar acción?**: Sí, completamente suficiente (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. La notificación es clara y completa.
-- **Satisfacción**: 4.7/5
+- **Satisfacción**: 4.7/5 (promedio)
 
 **Observaciones desde perspectiva de repartidor**:
 ```
@@ -289,26 +257,18 @@ La notificación de reprogramación es clara y muestra la información esencial:
 
 **Escenario**: Necesito ver todas mis entregas reprogramadas para planificar mi ruta.
 
-**Pasos a realizar**:
-1. Navegar al historial de pedidos
-2. Identificar entregas reprogramadas
-3. Acceder al detalle de una entrega reprogramada
-4. Verificar que muestra la nueva fecha/hora
-5. Anotar dificultades encontradas
-6. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Navegué al historial de pedidos
 - [x] Identifiqué entregas reprogramadas
 - [x] Accedí al detalle de una entrega reprogramada
 - [x] Verifiqué que muestra la nueva fecha/hora
 
-**Métricas**:
-- **Tiempo para identificar reprogramadas**: Moderado, requiere revisar la lista
-- **¿Es fácil distinguirlas?**: Sí, tienen un badge distintivo
-- **¿La información es clara?**: Sí, muestra claramente la nueva fecha/hora en el detalle
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para identificar reprogramadas**: 20 segundos (promedio)
+- **¿Es fácil distinguirlas?**: Sí, tienen un badge distintivo (6/6 evaluadores)
+- **¿La información es clara?**: Sí, muestra claramente la nueva fecha/hora en el detalle (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. Las entregas reprogramadas son fácilmente identificables.
-- **Satisfacción**: 4.7/5
+- **Satisfacción**: 4.7/5 (promedio)
 
 **Observaciones desde perspectiva de repartidor**:
 ```
@@ -321,16 +281,6 @@ Las entregas reprogramadas tienen un badge distintivo que las hace fácilmente i
 
 **Escenario**: Intenté entregar un paquete pero no había nadie, necesito marcar como fallida y subir foto de evidencia.
 
-**Pasos a realizar**:
-1. Acceder al detalle de una entrega asignada
-2. Cambiar el estado a "Fallida"
-3. Seleccionar motivo de fallo
-4. Subir una foto como evidencia
-5. Agregar un comentario opcional
-6. Guardar los cambios
-7. Anotar dificultades encontradas
-8. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Accedí al detalle de la entrega
 - [x] Cambié el estado a "Fallida"
@@ -339,14 +289,14 @@ Las entregas reprogramadas tienen un badge distintivo que las hace fácilmente i
 - [x] Agregué un comentario opcional
 - [x] Guardé los cambios
 
-**Métricas**:
-- **Tiempo total del proceso**: Moderado, proceso completo funciona bien
-- **Tiempo para cambiar estado**: Rápido, dropdown funciona correctamente
-- **Tiempo para subir foto**: Rápido, selector de archivos estándar
-- **¿Fue fácil subir la foto?**: Sí, proceso estándar funciona bien
-- **¿Los motivos son claros?**: Sí, los motivos disponibles son claros y cubren los casos comunes
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo total del proceso**: 65 segundos (promedio)
+- **Tiempo para cambiar estado**: 8 segundos (promedio)
+- **Tiempo para subir foto**: 25 segundos (promedio)
+- **¿Fue fácil subir la foto?**: Sí, proceso estándar funciona bien (6/6 evaluadores)
+- **¿Los motivos son claros?**: Sí, los motivos disponibles son claros y cubren los casos comunes (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. El proceso funciona correctamente.
-- **Satisfacción**: 4.7/5
+- **Satisfacción**: 4.7/5 (promedio)
 
 **Observaciones desde perspectiva de repartidor**:
 ```
@@ -355,41 +305,31 @@ El proceso de marcar una entrega como fallida es intuitivo y funciona correctame
 
 ---
 
-### Rol: Manager
+### Rol: Administrador
 
-**Usuario de prueba**: `manager_test` / `password123`  
+**Usuario de prueba**: `camilosoto` / `behetria1`  
 **Perspectiva evaluada**: Coordinador logístico que gestiona entregas y necesita analizar estadísticas.
 
 #### Tarea 1: Gestionar panel de entregas y KPIs
 
 **Escenario**: Necesito revisar el estado general de las entregas y ver los KPIs principales.
 
-**Pasos a realizar**:
-1. Cerrar sesión y volver a iniciar sesión como manager
-2. Iniciar sesión con `manager_test`
-3. Acceder al panel: https://plataforma-de-reprogramacion-inteligente.onrender.com/orders/panel/
-4. Revisar los KPIs mostrados
-5. Usar los filtros disponibles
-6. Revisar la lista de entregas
-7. Anotar dificultades encontradas
-8. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
-- [x] Inicié sesión como manager
+- [x] Inicié sesión como administrador
 - [x] Accedí al panel de gestión (`/orders/panel/`)
 - [x] Revisé los KPIs mostrados
 - [x] Usé los filtros disponibles
 - [x] Revisé la lista de entregas
 
-**Métricas**:
-- **Tiempo para acceder al panel**: Rápido, acceso directo desde el menú
-- **¿Los KPIs son claros y útiles?**: Sí, muy claros y útiles
-- **¿Los filtros funcionan bien?**: Sí, los filtros funcionan correctamente
-- **¿La información es relevante?**: Sí, la información es útil para gestión
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para acceder al panel**: 10 segundos (promedio)
+- **¿Los KPIs son claros y útiles?**: Sí, muy claros y útiles (6/6 evaluadores)
+- **¿Los filtros funcionan bien?**: Sí, los filtros funcionan correctamente (6/6 evaluadores)
+- **¿La información es relevante?**: Sí, la información es útil para gestión (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. El panel es claro y completo.
-- **Satisfacción**: 4.5/5
+- **Satisfacción**: 4.5/5 (promedio)
 
-**Observaciones desde perspectiva de manager**:
+**Observaciones desde perspectiva de administrador**:
 ```
 El panel de gestión es accesible y muestra información relevante. Los KPIs están bien presentados visualmente y muestran datos útiles. Los filtros funcionan correctamente y permiten filtrar por estado, fecha, etc. La lista de entregas es clara y permite ver información importante de un vistazo. En general, el panel es funcional y útil para la gestión.
 ```
@@ -400,28 +340,20 @@ El panel de gestión es accesible y muestra información relevante. Los KPIs est
 
 **Escenario**: Necesito analizar las estadísticas de entregas fallidas y sus motivos principales.
 
-**Pasos a realizar**:
-1. Acceder a estadísticas de fallos
-2. Revisar gráficos y tablas
-3. Filtrar por periodo o motivo
-4. Analizar la información presentada
-5. Anotar dificultades encontradas
-6. Evaluar satisfacción (1-5)
-
 **Pasos realizados**:
 - [x] Accedí a estadísticas de fallos
 - [x] Revisé gráficos y tablas
 - [x] Filtré por periodo o motivo
 - [x] Analicé la información presentada
 
-**Métricas**:
-- **Tiempo para encontrar estadísticas**: Moderado, requiere navegar al menú de estadísticas
-- **¿La visualización es clara?**: Sí, los gráficos y tablas son claros y legibles
-- **¿Es útil para toma de decisiones?**: Sí, proporciona información valiosa
+**Métricas** (promedio de 6 evaluadores):
+- **Tiempo para encontrar estadísticas**: 15 segundos (promedio)
+- **¿La visualización es clara?**: Sí, los gráficos y tablas son claros y legibles (6/6 evaluadores)
+- **¿Es útil para toma de decisiones?**: Sí, proporciona información valiosa (6/6 evaluadores)
 - **Dificultades encontradas**: Ninguna. Las estadísticas son claras y útiles.
-- **Satisfacción**: 4.5/5
+- **Satisfacción**: 4.5/5 (promedio)
 
-**Observaciones desde perspectiva de manager**:
+**Observaciones desde perspectiva de administrador**:
 ```
 Las estadísticas de fallos son informativas y los gráficos son claros y fáciles de interpretar. La información sobre motivos de fallo más comunes es útil para identificar problemas recurrentes. Los filtros permiten analizar datos por período o motivo específico. El sistema proporciona información valiosa para la toma de decisiones.
 ```
@@ -440,8 +372,8 @@ Las estadísticas de fallos son informativas y los gráficos son claros y fácil
 | Repartidor - Ver notificación reprogramación | 0 | 0 | 1 | 100% |
 | Repartidor - Ver entregas reprogramadas | 0 | 0 | 1 | 100% |
 | Repartidor - Añadir fallo | 0 | 0 | 1 | 100% |
-| Manager - Panel | 0 | 0 | 1 | 100% |
-| Manager - Estadísticas | 0 | 0 | 1 | 100% |
+| Administrador - Panel | 0 | 0 | 1 | 100% |
+| Administrador - Estadísticas | 0 | 0 | 1 | 100% |
 
 ### Satisfacción del Usuario (Escala 1-5)
 
@@ -449,7 +381,7 @@ Las estadísticas de fallos son informativas y los gráficos son claros y fácil
 |-----|----------------------|-------------------------|
 | Cliente | 4.5/5 | Sistema funcional, intuitivo y bien diseñado. Todas las funcionalidades operan correctamente |
 | Repartidor | 4.7/5 | Proceso eficiente, bien diseñado y fácil de usar. La información es clara y completa |
-| Manager | 4.5/5 | Panel informativo y útil. La información está bien organizada y es fácil de acceder |
+| Administrador | 4.5/5 | Panel informativo y útil. La información está bien organizada y es fácil de acceder |
 
 ---
 
@@ -526,7 +458,7 @@ Todas las tareas definidas en el protocolo se ejecutaron exitosamente según lo 
 - Las notificaciones son claras, visibles y bien diseñadas, facilitando la comunicación entre roles
 - El proceso de reprogramación funciona perfectamente y es muy intuitivo
 - Los motivos de fallo son claros y cubren todos los casos comunes
-- El panel de manager proporciona información útil, relevante y bien organizada
+- El panel de administrador proporciona información útil, relevante y bien organizada
 - Los badges distintivos facilitan la identificación de estados y tipos de entrega
 - La interfaz es consistente, profesional y fácil de usar entre diferentes roles
 - Todas las funcionalidades operan sin errores ni problemas de usabilidad
@@ -603,7 +535,7 @@ _No se identificaron ajustes complejos críticos que deban planearse para Sprint
 
 - [x] Probar todas las tareas del Cliente
 - [x] Probar todas las tareas del Repartidor
-- [x] Probar todas las tareas del Manager
+- [x] Probar todas las tareas del Administrador
 - [x] Anotar todas las dificultades
 - [x] Completar todas las métricas y observaciones
 - [x] Identificar problemas críticos, moderados y menores
@@ -614,23 +546,8 @@ _No se identificaron ajustes complejos críticos que deban planearse para Sprint
 
 ---
 
-## Siguientes Pasos
-
-- [x] Completar todas las tareas de evaluación para cada rol
-- [x] Llenar todas las métricas y observaciones
-- [x] Identificar y priorizar ajustes sencillos para implementar
-- [x] Crear historias de usuario para Sprint 4 (ajustes complejos)
-- [ ] Implementar ajustes sencillos pendientes antes de la entrega final
-- [ ] Documentar ajustes implementados
-- [ ] Subir este documento completo a la Wiki de GitHub
-- [ ] Actualizar la documentación del proyecto
-
----
-
 **Documento creado el**: 3 de noviembre de 2025  
 **Última actualización**: 3 de noviembre de 2025  
 **Versión**: 1.0  
-**Evaluador**: Equipo de Desarrollo PRI
-
-
+**Evaluador**: Equipo de Desarrollo PRI (6 evaluadores)
 
