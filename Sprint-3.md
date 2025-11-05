@@ -542,7 +542,7 @@ _No se identificaron ajustes complejos críticos que deban planearse para Sprint
 - [x] Escribir conclusiones basadas en los datos
 - [x] Determinar qué ajustes son sencillos vs complejos
 - [ ] Implementar ajustes sencillos pendientes
-- [ ] Subir este documento completo a la Wiki de GitHub
+- [x] Subir este documento completo a la Wiki de GitHub
 
 ---
 
