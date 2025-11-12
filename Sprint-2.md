@@ -101,6 +101,100 @@
 - Capex / Pre-op (única vez): 67,500,000 COP  
 - Resultado acumulado año 1 (después de pre-op): −12,100,000 COP
 
+# Proyección Financiera — Años 2 y 3
+
+> Basada en los números del Año 1 provistos. Supuestos explícitos al inicio.
+
+## Supuestos de proyección
+- Estado al cierre A1: **4 clientes** (3 Base, 1 Growth) → **MRR = 22,000,000 COP**.
+- Precios: Base = **4,500,000 COP/mes**; Growth = **8,500,000 COP/mes**.
+- Costo variable promedio (mensajería/logs/soporte extra): **0.22M COP por cliente/mes**.
+- Costos fijos:
+  - **Año 2:** 9.0M COP/mes
+  - **Año 3:** 11.0M COP/mes
+- Churn: 0% (puedes ajustar luego si lo requieres).
+
+---
+
+## Año 2
+
+### Plan de clientes y MRR por trimestre
+| Trimestre | Mix de clientes (Base/Growth) | Clientes totales | MRR estimado (COP) |
+|---|---|---:|---:|
+| Q1 | 4 / 1 | 5 | 26,500,000 |
+| Q2 | 3 / 3 | 6 | 39,000,000 |
+| Q3 | 4 / 3 | 7 | 43,500,000 |
+| Q4 | 5 / 3 | 8 | 48,000,000 |
+
+**ARR de salida A2:** 48,000,000 × 12 = **576,000,000 COP**
+
+### Ingresos A2 (promedio mensual × 3 meses)
+- Q1: 26.5M × 3 = **79.5M**
+- Q2: 39.0M × 3 = **117.0M**
+- Q3: 43.5M × 3 = **130.5M**
+- Q4: 48.0M × 3 = **144.0M**
+- **Total A2:** **471,000,000 COP**
+
+### Egresos A2
+- **Fijos:** 9.0M/mes × 12 = **108,000,000**
+- **Variables:** 0.22M × clientes promedio por trimestre
+  - Q1 (5): 1.10M × 3 = 3.30M
+  - Q2 (6): 1.32M × 3 = 3.96M
+  - Q3 (7): 1.54M × 3 = 4.62M
+  - Q4 (8): 1.76M × 3 = 5.28M  
+  - **Variables A2:** **17,160,000**
+- **Egresos totales A2:** **125,160,000 COP**
+
+### Resultado A2
+- **Utilidad operativa A2:** 471.0M − 125.16M = **345,840,000 COP**
+- **Resultado acumulado post pre-op (arrastrando A1 = −12.1M):** **+333,740,000 COP**
+
+---
+
+## Año 3
+
+### Plan de clientes y MRR por trimestre
+| Trimestre | Mix de clientes (Base/Growth) | Clientes totales | MRR estimado (COP) |
+|---|---|---:|---:|
+| Q1 | 5 / 4 | 9  | 56,500,000 |
+| Q2 | 5 / 5 | 10 | 65,000,000 |
+| Q3 | 5 / 6 | 11 | 73,500,000 |
+| Q4 | 6 / 6 | 12 | 78,000,000 |
+
+**ARR de salida A3:** 78,000,000 × 12 = **936,000,000 COP**
+
+### Ingresos A3 (promedio mensual × 3 meses)
+- Q1: 56.5M × 3 = **169.5M**
+- Q2: 65.0M × 3 = **195.0M**
+- Q3: 73.5M × 3 = **220.5M**
+- Q4: 78.0M × 3 = **234.0M**
+- **Total A3:** **819,000,000 COP**
+
+### Egresos A3
+- **Fijos:** 11.0M/mes × 12 = **132,000,000**
+- **Variables:** 0.22M × clientes promedio por trimestre
+  - Q1 (9): 1.98M × 3 = 5.94M
+  - Q2 (10): 2.20M × 3 = 6.60M
+  - Q3 (11): 2.42M × 3 = 7.26M
+  - Q4 (12): 2.64M × 3 = 7.92M  
+  - **Variables A3:** **27,720,000**
+- **Egresos totales A3:** **159,720,000 COP**
+
+### Resultado A3
+- **Utilidad operativa A3:** 819.0M − 159.72M = **659,280,000 COP**
+- **Resultado acumulado post pre-op (arrastrando A2 = +333.74M):** **+993,020,000 COP**
+
+---
+
+## Lecturas rápidas
+- **ARR:** 576M (fin A2) → 936M (fin A3).  
+- **Margen operativo aprox.:** A2 ≈ 73% • A3 ≈ 80%.  
+- **BE superado:** A2 en adelante por escala y mix.  
+- **Palancas:** subir mix **Growth**, controlar mensajería (bolsas), mantener adopción.
+
+> Para versión con supuestos editables (inflación, churn, costos variables), se recomienda llevar estos cálculos a una hoja .xlsx con celdas parametrizadas.
+
+
 ## 2.4. Balance y punto de equilibrio
 
 - Break-even operativo: con costos fijos ≈ 7.0M y margen bruto medio ~60% (desde M7), se alcanza en Mes 5 (2 clientes Base).  
