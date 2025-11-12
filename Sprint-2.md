@@ -34,10 +34,9 @@
 | Personal (descubrimiento, UX, dev, QA – 10 sem)  |               0 |    48,000,000 |  48,000,000 |
 | Equipos (laptops y periféricos)                  |       6,000,000 |             0 |   6,000,000 |
 | Software (repos, monitoreo, error tracking 3m)   |               0 |     3,000,000 |   3,000,000 |
-| Materiales / salidas de campo (piloto)           |       2,000,000 |             0 |   2,000,000 |
 | Servicios técnicos (API/SSO para POC)            |               0 |     8,000,000 |   8,000,000 |
 | Publicaciones / dominio / SSL / legal básico     |               0 |     2,500,000 |   2,500,000 |
-| **TOTAL**                                        |   **8,000,000** | **61,500,000**| **69,500,000** |
+| **TOTAL**                                        |   **6,000,000** | **61,500,000**| **67,500,000** |
 
 ## 2.2. Presupuesto de la operación (mensual)
 
@@ -99,8 +98,8 @@
 - Ingresos: 150,000,000 COP  
 - Egresos: 94,600,000 COP  
 - Resultado neto operación: 55,400,000 COP  
-- Capex / Pre-op (única vez): 69,500,000 COP  
-- Resultado acumulado año 1 (después de pre-op): −14,100,000 COP
+- Capex / Pre-op (única vez): 67,500,000 COP  
+- Resultado acumulado año 1 (después de pre-op): −12,100,000 COP
 
 ## 2.4. Balance y punto de equilibrio
 
